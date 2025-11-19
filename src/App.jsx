@@ -10,10 +10,10 @@ function App() {
 
   return (
     <>
-    {/* <Navbar />
-    <Sidebar />
-    <Herosection />
-    <PopularProducts /> */}
+    {/* <Navbar /> */}
+    {/* <Sidebar /> */}
+    {/* <Herosection /> */}
+    {/* <PopularProducts /> */}
     <DashboardLayout />
     
         
