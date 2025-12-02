@@ -74,7 +74,7 @@ import Profile from "../assets/Profile.jpeg";
 const Navbar = () => {
   return (
     <nav className="bg-white sticky top-0 z-50 w-full shadow-sm rounded-tl-xl rounded-tr-xl">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between ">
 
         {/* Logo */}
         <div className="flex items-center space-x-2">
